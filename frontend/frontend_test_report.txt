@@ -1,0 +1,321 @@
+
+ RUN  v1.6.1 /app
+
+stderr | src/components/crm/CrmImportHistory.test.tsx > CrmImportHistory > renders history when open
+Warning: Function components cannot be given refs. Attempts to access this ref will fail. Did you mean to use React.forwardRef()?
+
+Check the render method of `DialogClose`.
+    at Button (/app/src/components/ui/button.tsx:39:3)
+    at DialogClose (file:///app/node_modules/@base-ui/react/esm/dialog/close/DialogClose.js:18:5)
+    at div
+    at FloatingFocusManager (file:///app/node_modules/@base-ui/react/esm/floating-ui-react/components/FloatingFocusManager.js:115:5)
+    at DialogPopup (file:///app/node_modules/@base-ui/react/esm/dialog/popup/DialogPopup.js:33:5)
+    at FloatingPortal (file:///app/node_modules/@base-ui/react/esm/floating-ui-react/components/FloatingPortal.js:100:5)
+    at DialogPortal (file:///app/node_modules/@base-ui/react/esm/dialog/portal/DialogPortal.js:20:5)
+    at SheetPortal (/app/src/components/ui/sheet.tsx:32:27)
+    at SheetContent (/app/src/components/ui/sheet.tsx:61:3)
+    at DialogRoot (file:///app/node_modules/@base-ui/react/esm/dialog/root/DialogRoot.js:18:5)
+    at Sheet (/app/src/components/ui/sheet.tsx:11:21)
+    at CrmImportHistory (/app/src/components/crm/CrmImportHistory.tsx:22:3)
+
+ ✓ src/components/crm/CrmImportHistory.test.tsx > CrmImportHistory > renders history when open
+stderr | src/components/crm/CrmImportHistory.test.tsx > CrmImportHistory > triggers rollback when button is clicked
+Rollback failed TypeError: Cannot read properties of undefined (reading 'success')
+    at handleRollback (/app/src/components/crm/CrmImportHistory.tsx:84:19)
+    at runNextTicks (node:internal/process/task_queues:60:5)
+    at listOnTimeout (node:internal/timers:538:9)
+    at processTimers (node:internal/timers:512:7)
+
+ × src/components/crm/CrmImportHistory.test.tsx > CrmImportHistory > triggers rollback when button is clicked 1125ms
+   → expected "spy" to be called 2 times, but got 1 times
+
+Ignored nodes: comments, script, style
+[36m<html[39m
+  [33mdata-base-ui-scroll-locked[39m=[32m""[39m
+  [33mstyle[39m=[32m"scrollbar-gutter: stable; overflow-y: hidden; overflow-x: hidden; scroll-behavior: unset;"[39m
+[36m>[39m
+  [36m<head />[39m
+  [36m<body[39m
+    [33mstyle[39m=[32m"position: relative; height: calc(100dvh - 784px); width: calc(100vw - 1040px); box-sizing: border-box; overflow: hidden; scroll-behavior: unset;"[39m
+  [36m>[39m
+    [36m<div[39m
+      [33maria-hidden[39m=[32m"true"[39m
+      [33mdata-base-ui-inert[39m=[32m""[39m
+    [36m/>[39m
+    [36m<div[39m
+      [33mdata-base-ui-portal[39m=[32m""[39m
+      [33mdata-slot[39m=[32m"sheet-portal"[39m
+      [33mid[39m=[32m":r8:"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33maria-hidden[39m=[32m"true"[39m
+        [33mdata-base-ui-inert[39m=[32m""[39m
+        [33mrole[39m=[32m"presentation"[39m
+        [33mstyle[39m=[32m"position: fixed; inset: 0; user-select: none;"[39m
+      [36m/>[39m
+      [36m<div[39m
+        [33maria-hidden[39m=[32m"true"[39m
+        [33mclass[39m=[32m"fixed inset-0 z-50 bg-black/10 duration-100 data-ending-style:opacity-0 data-starting-style:opacity-0 supports-backdrop-filter:backdrop-blur-xs data-open:animate-in data-open:fade-in-0 data-closed:animate-out data-closed:fade-out-0"[39m
+        [33mdata-base-ui-inert[39m=[32m""[39m
+        [33mdata-open[39m=[32m""[39m
+        [33mdata-slot[39m=[32m"sheet-overlay"[39m
+        [33mrole[39m=[32m"presentation"[39m
+        [33mstyle[39m=[32m"user-select: none;"[39m
+      [36m/>[39m
+      [36m<span[39m
+        [33mdata-base-ui-focus-guard[39m=[32m""[39m
+        [33mdata-type[39m=[32m"inside"[39m
+        [33mrole[39m=[32m"button"[39m
+        [33mstyle[39m=[32m"clip-path: inset(50%); overflow: hidden; white-space: nowrap; border: 0px; padding: 0px; width: 1px; height: 1px; margin: -1px; position: fixed; top: 0px; left: 0px;"[39m
+        [33mtabindex[39m=[32m"0"[39m
+      [36m/>[39m
+      [36m<div[39m
+        [33maria-describedby[39m=[32m"base-ui-:ra:"[39m
+        [33maria-labelledby[39m=[32m"base-ui-:r9:"[39m
+        [33mclass[39m=[32m"fixed z-50 flex flex-col gap-4 bg-background bg-clip-padding text-sm shadow-lg transition duration-200 ease-in-out data-[side=bottom]:inset-x-0 data-[side=bottom]:bottom-0 data-[side=bottom]:h-auto data-[side=bottom]:border-t data-[side=left]:inset-y-0 data-[side=left]:left-0 data-[side=left]:h-full data-[side=left]:w-3/4 data-[side=left]:border-r data-[side=right]:inset-y-0 data-[side=right]:right-0 data-[side=right]:h-full data-[side=right]:w-3/4 data-[side=right]:border-l data-[side=top]:inset-x-0 data-[side=top]:top-0 data-[side=top]:h-auto data-[side=top]:border-b data-[side=left]:sm:max-w-sm data-[side=right]:sm:max-w-sm data-open:animate-in data-open:fade-in-0 data-[side=bottom]:data-open:slide-in-from-bottom-10 data-[side=left]:data-open:slide-in-from-left-10 data-[side=right]:data-open:slide-in-from-right-10 data-[side=top]:data-open:slide-in-from-top-10 data-closed:animate-out data-closed:fade-out-0 data-[side=bottom]:data-closed:slide-out-to-bottom-10 data-[side=left]:data-closed:slide-out-to-left-10 data-[side=right]:data-closed:slide-out-to-right-10 data-[side=top]:data-closed:slide-out-to-top-10 sm:max-w-md w-full"[39m
+        [33mdata-base-ui-focusable[39m=[32m""[39m
+        [33mdata-open[39m=[32m""[39m
+        [33mdata-side[39m=[32m"right"[39m
+        [33mdata-slot[39m=[32m"sheet-content"[39m
+        [33mid[39m=[32m":r6:"[39m
+        [33mrole[39m=[32m"dialog"[39m
+        [33mstyle[39m=[32m"--nested-dialogs: 0;"[39m
+        [33mtabindex[39m=[32m"-1"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"flex flex-col gap-0.5 p-4 mb-4"[39m
+          [33mdata-slot[39m=[32m"sheet-header"[39m
+        [36m>[39m
+          [36m<h2[39m
+            [33mclass[39m=[32m"text-base font-medium text-foreground flex items-center gap-2"[39m
+            [33mdata-slot[39m=[32m"sheet-title"[39m
+            [33mid[39m=[32m"base-ui-:r9:"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-history h-5 w-5"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M3 3v5h5"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 7v5l4 2"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0mImport History[0m
+          [36m</h2>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"text-sm text-muted-foreground"[39m
+            [33mdata-slot[39m=[32m"sheet-description"[39m
+            [33mid[39m=[32m"base-ui-:ra:"[39m
+          [36m>[39m
+            [0mView and manage recent CRM data imports.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"relative h-[calc(100vh-140px)] pr-4"[39m
+          [33mdata-has-overflow-x[39m=[32m""[39m
+          [33mdata-has-overflow-y[39m=[32m""[39m
+          [33mdata-slot[39m=[32m"scroll-area"[39m
+          [33mrole[39m=[32m"presentation"[39m
+          [33mstyle[39m=[32m"position: relative; --scroll-area-corner-height: 0px; --scroll-area-corner-width: 0px;"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"size-full rounded-[inherit] transition-[color,box-shadow] outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50 focus-visible:outline-1 base-ui-disable-scrollbar"[39m
+            [33mdata-has-overflow-x[39m=[32m""[39m
+            [33mdata-has-overflow-y[39m=[32m""[39m
+            [33mdata-id[39m=[32m"base-ui-:rb:-viewport"[39m
+            [33mdata-slot[39m=[32m"scroll-area-viewport"[39m
+            [33mrole[39m=[32m"presentation"[39m
+            [33mstyle[39m=[32m"overflow: scroll;"[39m
+            [33mtabindex[39m=[32m"0"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"space-y-6"[39m
+            [36m>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"space-y-3 p-4 rounded-lg border bg-card/50 shadow-sm transition-colors hover:bg-card"[39m
+              [36m>[39m
+                [36m<div[39m
+                 ...
+ ✓ src/components/crm/CrmImportHistory.test.tsx > CrmImportHistory > shows empty state when no batches
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/components/crm/CrmImportHistory.test.tsx > CrmImportHistory > triggers rollback when button is clicked
+AssertionError: expected "spy" to be called 2 times, but got 1 times
+
+Ignored nodes: comments, script, style
+[36m<html[39m
+  [33mdata-base-ui-scroll-locked[39m=[32m""[39m
+  [33mstyle[39m=[32m"scrollbar-gutter: stable; overflow-y: hidden; overflow-x: hidden; scroll-behavior: unset;"[39m
+[36m>[39m
+  [36m<head />[39m
+  [36m<body[39m
+    [33mstyle[39m=[32m"position: relative; height: calc(100dvh - 784px); width: calc(100vw - 1040px); box-sizing: border-box; overflow: hidden; scroll-behavior: unset;"[39m
+  [36m>[39m
+    [36m<div[39m
+      [33maria-hidden[39m=[32m"true"[39m
+      [33mdata-base-ui-inert[39m=[32m""[39m
+    [36m/>[39m
+    [36m<div[39m
+      [33mdata-base-ui-portal[39m=[32m""[39m
+      [33mdata-slot[39m=[32m"sheet-portal"[39m
+      [33mid[39m=[32m":r8:"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33maria-hidden[39m=[32m"true"[39m
+        [33mdata-base-ui-inert[39m=[32m""[39m
+        [33mrole[39m=[32m"presentation"[39m
+        [33mstyle[39m=[32m"position: fixed; inset: 0; user-select: none;"[39m
+      [36m/>[39m
+      [36m<div[39m
+        [33maria-hidden[39m=[32m"true"[39m
+        [33mclass[39m=[32m"fixed inset-0 z-50 bg-black/10 duration-100 data-ending-style:opacity-0 data-starting-style:opacity-0 supports-backdrop-filter:backdrop-blur-xs data-open:animate-in data-open:fade-in-0 data-closed:animate-out data-closed:fade-out-0"[39m
+        [33mdata-base-ui-inert[39m=[32m""[39m
+        [33mdata-open[39m=[32m""[39m
+        [33mdata-slot[39m=[32m"sheet-overlay"[39m
+        [33mrole[39m=[32m"presentation"[39m
+        [33mstyle[39m=[32m"user-select: none;"[39m
+      [36m/>[39m
+      [36m<span[39m
+        [33mdata-base-ui-focus-guard[39m=[32m""[39m
+        [33mdata-type[39m=[32m"inside"[39m
+        [33mrole[39m=[32m"button"[39m
+        [33mstyle[39m=[32m"clip-path: inset(50%); overflow: hidden; white-space: nowrap; border: 0px; padding: 0px; width: 1px; height: 1px; margin: -1px; position: fixed; top: 0px; left: 0px;"[39m
+        [33mtabindex[39m=[32m"0"[39m
+      [36m/>[39m
+      [36m<div[39m
+        [33maria-describedby[39m=[32m"base-ui-:ra:"[39m
+        [33maria-labelledby[39m=[32m"base-ui-:r9:"[39m
+        [33mclass[39m=[32m"fixed z-50 flex flex-col gap-4 bg-background bg-clip-padding text-sm shadow-lg transition duration-200 ease-in-out data-[side=bottom]:inset-x-0 data-[side=bottom]:bottom-0 data-[side=bottom]:h-auto data-[side=bottom]:border-t data-[side=left]:inset-y-0 data-[side=left]:left-0 data-[side=left]:h-full data-[side=left]:w-3/4 data-[side=left]:border-r data-[side=right]:inset-y-0 data-[side=right]:right-0 data-[side=right]:h-full data-[side=right]:w-3/4 data-[side=right]:border-l data-[side=top]:inset-x-0 data-[side=top]:top-0 data-[side=top]:h-auto data-[side=top]:border-b data-[side=left]:sm:max-w-sm data-[side=right]:sm:max-w-sm data-open:animate-in data-open:fade-in-0 data-[side=bottom]:data-open:slide-in-from-bottom-10 data-[side=left]:data-open:slide-in-from-left-10 data-[side=right]:data-open:slide-in-from-right-10 data-[side=top]:data-open:slide-in-from-top-10 data-closed:animate-out data-closed:fade-out-0 data-[side=bottom]:data-closed:slide-out-to-bottom-10 data-[side=left]:data-closed:slide-out-to-left-10 data-[side=right]:data-closed:slide-out-to-right-10 data-[side=top]:data-closed:slide-out-to-top-10 sm:max-w-md w-full"[39m
+        [33mdata-base-ui-focusable[39m=[32m""[39m
+        [33mdata-open[39m=[32m""[39m
+        [33mdata-side[39m=[32m"right"[39m
+        [33mdata-slot[39m=[32m"sheet-content"[39m
+        [33mid[39m=[32m":r6:"[39m
+        [33mrole[39m=[32m"dialog"[39m
+        [33mstyle[39m=[32m"--nested-dialogs: 0;"[39m
+        [33mtabindex[39m=[32m"-1"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"flex flex-col gap-0.5 p-4 mb-4"[39m
+          [33mdata-slot[39m=[32m"sheet-header"[39m
+        [36m>[39m
+          [36m<h2[39m
+            [33mclass[39m=[32m"text-base font-medium text-foreground flex items-center gap-2"[39m
+            [33mdata-slot[39m=[32m"sheet-title"[39m
+            [33mid[39m=[32m"base-ui-:r9:"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-history h-5 w-5"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M3 3v5h5"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 7v5l4 2"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [0mImport History[0m
+          [36m</h2>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"text-sm text-muted-foreground"[39m
+            [33mdata-slot[39m=[32m"sheet-description"[39m
+            [33mid[39m=[32m"base-ui-:ra:"[39m
+          [36m>[39m
+            [0mView and manage recent CRM data imports.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"relative h-[calc(100vh-140px)] pr-4"[39m
+          [33mdata-has-overflow-x[39m=[32m""[39m
+          [33mdata-has-overflow-y[39m=[32m""[39m
+          [33mdata-slot[39m=[32m"scroll-area"[39m
+          [33mrole[39m=[32m"presentation"[39m
+          [33mstyle[39m=[32m"position: relative; --scroll-area-corner-height: 0px; --scroll-area-corner-width: 0px;"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"size-full rounded-[inherit] transition-[color,box-shadow] outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50 focus-visible:outline-1 base-ui-disable-scrollbar"[39m
+            [33mdata-has-overflow-x[39m=[32m""[39m
+            [33mdata-has-overflow-y[39m=[32m""[39m
+            [33mdata-id[39m=[32m"base-ui-:rb:-viewport"[39m
+            [33mdata-slot[39m=[32m"scroll-area-viewport"[39m
+            [33mrole[39m=[32m"presentation"[39m
+            [33mstyle[39m=[32m"overflow: scroll;"[39m
+            [33mtabindex[39m=[32m"0"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"space-y-6"[39m
+            [36m>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"space-y-3 p-4 rounded-lg border bg-card/50 shadow-sm transition-colors hover:bg-card"[39m
+              [36m>[39m
+                [36m<div[39m
+                 ...
+ ❯ src/components/crm/CrmImportHistory.test.tsx:69:29
+     67|         // Wait for the subsequent fetchHistory call
+     68|         await waitFor(() => {
+     69|             expect(api.get).toHaveBeenCalledTimes(2); // One on mount/…
+       |                             ^
+     70|         });
+     71|     });
+ ❯ runWithExpensiveErrorDiagnosticsDisabled node_modules/@testing-library/dom/dist/config.js:47:12
+ ❯ checkCallback node_modules/@testing-library/dom/dist/wait-for.js:124:77
+ ❯ Timeout.checkRealTimersCallback node_modules/@testing-library/dom/dist/wait-for.js:118:16
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+⎯⎯⎯⎯⎯⎯ Unhandled Errors ⎯⎯⎯⎯⎯⎯
+
+Vitest caught 1 unhandled error during the test run.
+This might cause false positive tests. Resolve unhandled errors to make sure your tests are not affected.
+
+⎯⎯⎯⎯ Unhandled Rejection ⎯⎯⎯⎯⎯
+TypeError: Cannot read properties of undefined (reading 'error')
+ ❯ handleRollback src/components/crm/CrmImportHistory.tsx:89:19
+     87|         } catch (error: any) {
+     88|             console.error('Rollback failed', error);
+     89|             toast.error(error.response?.data?.error || 'An unexpected …
+       |                   ^
+     90|         } finally {
+     91|             setIsRollingBack(null);
+ ❯ runNextTicks node:internal/process/task_queues:60:5
+ ❯ listOnTimeout node:internal/timers:538:9
+ ❯ processTimers node:internal/timers:512:7
+
+This error originated in "src/components/crm/CrmImportHistory.test.tsx" test file. It doesn't mean the error was thrown inside the file itself, but while it was running.
+The latest test that might've caused the error is "triggers rollback when button is clicked". It might mean one of the following:
+- The error was thrown, while Vitest was running this test.
+- If the error occurred after the test had been completed, this was the last documented test before it was thrown.
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 2 passed (3)
+     Errors  1 error
+   Start at  11:26:11
+   Duration  3.74s (transform 215ms, setup 97ms, collect 980ms, tests 1.46s, environment 452ms, prepare 226ms)
+

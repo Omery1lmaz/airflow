@@ -1,0 +1,28 @@
+
+> frontend@0.0.0 test
+> vitest run CrmImportHistory.test.tsx --run
+
+
+ RUN  v1.6.1 /app
+
+ ❯ src/components/crm/CrmImportHistory.test.tsx  (0 test)
+
+⎯⎯⎯⎯⎯⎯ Failed Suites 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/components/crm/CrmImportHistory.test.tsx [ src/components/crm/CrmImportHistory.test.tsx ]
+Error: Failed to resolve import "@/components/ui/use-toast" from "src/components/crm/CrmImportHistory.tsx". Does the file exist?
+ ❯ TransformPluginContext._formatError node_modules/vitest/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49258:41
+ ❯ TransformPluginContext.error node_modules/vitest/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49253:16
+ ❯ normalizeUrl node_modules/vitest/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64307:23
+ ❯ async file:/app/node_modules/vitest/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64439:39
+ ❯ TransformPluginContext.transform node_modules/vitest/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64366:7
+ ❯ PluginContainer.transform node_modules/vitest/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18
+ ❯ loadAndTransform node_modules/vitest/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  no tests
+   Start at  11:11:38
+   Duration  1.52s (transform 93ms, setup 90ms, collect 0ms, tests 0ms, environment 428ms, prepare 205ms)
+
